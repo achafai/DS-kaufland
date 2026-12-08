@@ -1,0 +1,27 @@
+# Environments & Secrets
+.venv/
+venv/
+.env
+
+# Data & Large Models
+*.pptx
+week*.md
+week_1.ipynb
+*.parquet
+*.db
+*.xlsx
+fore*
+app_*.py
+
+
+data/
+week_*_*/
+_*/
+clu*/
+dep*/
+for*/
+ml*/
+
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
