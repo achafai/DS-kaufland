@@ -69,13 +69,8 @@ Rather than treating modeling techniques in isolation, this project connects eac
 
 ## Setup & Usage
 
-1. **Clone the repository:**
-   ```bash
-   git clone <your-repo-url>
-   cd <your-repo-name>
-   ```
-2. **Install dependencies:**
+1. **Install dependencies:**
    ```bash
    pip install pandas numpy scikit-learn scipy matplotlib seaborn shap mlflow streamlit
    ```
-3. **Note on Data:** To run the notebooks locally, supply a compatible schema-matched dataset in your local data directory (ignored via `.gitignore` to ensure no confidential data is committed).
+2. **Note on Data:** To run the notebooks locally, supply a compatible schema-matched dataset in your local data directory (ignored via `.gitignore` to ensure no confidential data is committed).
